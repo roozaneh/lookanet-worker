@@ -1,0 +1,5 @@
+.wrangler/
+*.secret.json
+.env
+HANDOFF.md
+FINANCIAL_REPORT.md
